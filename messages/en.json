@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Premium Coffee Beans",
+    "subtitle": "Discover the world's best coffee beans, fresh and aromatic",
+    "cta": "View Products"
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Carefully selected for coffee lovers",
+    "origin": "Origin",
+    "price": "Price",
+    "addToCart": "Add to Cart"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "contact": "Contact Us"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  }
+}

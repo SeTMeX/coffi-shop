@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "products": "Produse",
+    "about": "Despre Noi",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Boabe de Cafea Premium",
+    "subtitle": "Descoperă cele mai bune boabe de cafea din lume, proaspete și aromate",
+    "cta": "Vezi Produsele"
+  },
+  "products": {
+    "title": "Produsele Noastre",
+    "subtitle": "Selectate cu grijă pentru iubitorii de cafea",
+    "origin": "Origine",
+    "price": "Preț",
+    "addToCart": "Adaugă în Coș"
+  },
+  "footer": {
+    "rights": "Toate drepturile rezervate",
+    "contact": "Contactează-ne"
+  },
+  "theme": {
+    "light": "Luminos",
+    "dark": "Întunecat"
+  }
+}
